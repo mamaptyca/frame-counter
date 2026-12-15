@@ -68,9 +68,9 @@ class $modify(FrameInputLayer, GJBaseGameLayer) {
 };
 
 class $modify(FramePlayLayer, PlayLayer) {
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
         g_label = nullptr;
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
 
         if (Mod::get()->getSettingValue<bool>("enabled")) {
             auto size = CCDirector::get()->getWinSize();
