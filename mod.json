@@ -1,1 +1,21 @@
-
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "user.frame-counter",
+    "name": "Click Frame Counter",
+    "developer": "user",
+    "description": "Shows the physics frame of every press and release.",
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Show counter",
+            "default": true
+        }
+    }
+}
